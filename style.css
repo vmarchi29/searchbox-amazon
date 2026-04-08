@@ -1,0 +1,112 @@
+body{
+    background-color: rgb(155, 167, 155);
+}
+.bottom{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.products{
+    height: 500px;
+    width: 300px;
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    padding: 20px;
+    position: relative;
+}
+.product img{
+    height: 100px;
+    width: 100px;
+}
+.products h1{
+    font-size: 20px;
+}
+.case{
+    height: 500px;
+    width: 200px;
+}
+#prods{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    text-align: center;
+}
+.searchbox{
+    height: 40px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+}
+h2{
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+}
+.dark .products{
+    background-color: #2d2d2d;
+}
+.dark .searchbox{
+    background-color: #3d3d3d;
+    color: white;
+}
+.dark h1, .dark h2, .dark p{
+    color: white;
+}
+.dark{
+    background-color: #1a1a1a;
+}
+@media(max-width:768px){
+    .bottom{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        margin-top: 20px;
+        gap: 10px;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+    .products{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        box-sizing: border-box;
+        position: relative;
+    }
+    .products h1{
+        width: 100%;
+        font-size: 11px;
+        margin: 0 0 5px 0;
+    }
+    .products h2{
+        width: 100%;
+        position: static;
+        font-size: 10px;
+        margin-top: 10px;
+    }
+    .product{
+        width: 50%;
+        box-sizing: border-box;
+        padding: 5px;
+    }
+    .product img{
+        height: 60px;
+        width: 60px;
+    }
+    .name{
+        font-size: 10px;
+    }
+    #prods{
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    .case{
+        height: 100px;
+        width: 100%;
+    }
+    .searchbox{
+        width: 90%;
+    }
+}
